@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>/* 古い住所（github.io/chozenji）で開かれたら、新しい住所の同じページへ移す（2026年10月1日、Cloudflare Pagesへ移した） */if(/\.github\.io$/.test(location.hostname)){location.replace("https://chozenji.pages.dev/"+location.pathname.replace(/^\/chozenji\/?/,"")+location.search+location.hash);}</script>
+  <link rel="canonical" href="https://chozenji.pages.dev/hotoke-en" />
+
+  <title>The Buddhas of Chozenji | Chozenji Temple</title>
+  <meta name="description" content="Meet the Buddhas of Chozenji Temple in Makino, Takashima, Shiga, one by one. Knowing why each one looks the way it does makes your visit a little more fun." />
+
+  <style>
+    :root {
+      --main: #2f4f3f;
+      --main-dark: #243b30;
+      --sub: #8a6f45;
+      --bg: #f7f4ee;
+      --white: #ffffff;
+      --text: #2b2b2b;
+      --muted: #666666;
+      --line: rgba(0, 0, 0, 0.08);
+      --soft: #eee6da;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.8;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(8px);
+    }
+
+    .header-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .site-title {
+      font-size: 22px;
+      font-weight: bold;
+      letter-spacing: 0.08em;
+      color: var(--main);
+      white-space: nowrap;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 14px;
+      font-family: sans-serif;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .site-nav a {
+      color: var(--text);
+      padding-bottom: 3px;
+      border-bottom: 1px solid transparent;
+    }
+
+    .site-nav a:hover,
+    .site-nav a.current {
+      color: var(--sub);
+      border-bottom: 1px solid var(--sub);
+    }
+
+    .site-nav .language-link {
+      padding: 5px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--white);
+      color: var(--main);
+    }
+
+    .site-nav .language-link:hover {
+      background: var(--main);
+      color: var(--white);
+      border-color: var(--main);
+    }
+
+    .hero {
+      min-height: 430px;
+      padding: 86px 24px 78px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--white);
+      background:
+        linear-gradient(rgba(28, 43, 34, 0.50), rgba(28, 43, 34, 0.58)),
+        url("images/zazen-hero.jpg") center center / cover no-repeat;
+    }
+
+    .hero-content {
+      max-width: 880px;
+    }
+
+    .hero-sub {
+      font-size: 15px;
+      letter-spacing: 0.16em;
+      margin-bottom: 14px;
+      font-family: sans-serif;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 6vw, 64px);
+      margin: 0 0 18px;
+      letter-spacing: 0.08em;
+      font-weight: normal;
+    }
+
+    .hero-copy {
+      font-size: 18px;
+      margin: 0 auto 32px;
+      max-width: 760px;
+      line-height: 2;
+    }
+
+    .button-area {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 26px;
+      border-radius: 999px;
+      background: var(--white);
+      color: var(--main);
+      font-weight: bold;
+      font-family: sans-serif;
+      border: 1px solid transparent;
+    }
+
+    .btn:hover {
+      opacity: 0.88;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 1px solid var(--white);
+    }
+
+    .btn-green {
+      background: var(--main);
+      color: var(--white);
+    }
+
+    section {
+      padding: 80px 24px;
+      scroll-margin-top: 90px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-title span {
+      display: block;
+      color: var(--sub);
+      font-size: 13px;
+      letter-spacing: 0.18em;
+      font-family: sans-serif;
+      margin-bottom: 8px;
+    }
+
+    .section-title h2 {
+      font-size: 30px;
+      margin: 0;
+      font-weight: normal;
+      letter-spacing: 0.08em;
+      color: var(--main);
+    }
+
+    .lead {
+      max-width: 780px;
+      margin: 0 auto;
+      text-align: center;
+      font-size: 17px;
+    }
+
+    .two-column {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .two-column.reverse {
+      grid-template-columns: 1.1fr 1fr;
+    }
+
+    .text-block {
+      font-size: 17px;
+    }
+
+    .text-block p {
+      margin-top: 0;
+      margin-bottom: 18px;
+    }
+
+    .photo-card {
+      position: relative;
+      min-height: 340px;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      background: var(--soft);
+    }
+
+    .photo-card.tall {
+      min-height: 460px;
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 100%;
+      min-height: inherit;
+      object-fit: cover;
+    }
+
+    .photo-card.contain img {
+      object-fit: contain;
+      background: #111111;
+    }
+
+    .photo-label {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      margin: 0;
+      padding: 10px 16px;
+      background: rgba(255, 255, 255, 0.88);
+      color: var(--main);
+      font-size: 13px;
+      font-family: sans-serif;
+      letter-spacing: 0.08em;
+    }
+
+    .photo-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 34px;
+    }
+
+    .photo-figure {
+      margin: 0;
+      background: var(--white);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    }
+
+    .photo-figure img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+
+    .photo-figure.contain img {
+      object-fit: contain;
+      background: #111111;
+    }
+
+    .photo-figure figcaption {
+      padding: 14px 18px 18px;
+      color: var(--muted);
+      font-size: 14px;
+      font-family: sans-serif;
+      line-height: 1.7;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .cards.single {
+      grid-template-columns: 1fr;
+      max-width: 680px;
+      margin: 34px auto 0;
+    }
+
+    .card {
+      background: var(--white);
+      padding: 28px;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: var(--main);
+      font-size: 21px;
+    }
+
+    .card p {
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    .flow-layout {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .flow {
+      display: grid;
+      gap: 18px;
+    }
+
+    .flow-item {
+      display: grid;
+      grid-template-columns: 64px 1fr;
+      gap: 18px;
+      background: var(--white);
+      padding: 22px;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    }
+
+    .flow-number {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--main);
+      color: var(--white);
+      font-family: sans-serif;
+      font-weight: bold;
+    }
+
+    .flow-item h3 {
+      margin: 0 0 8px;
+      color: var(--main);
+      font-size: 20px;
+    }
+
+    .flow-item p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .price-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 34px;
+    }
+
+    .price-card {
+      background: var(--white);
+      padding: 32px;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+      border-top: 4px solid var(--main);
+    }
+
+    .price-card h3 {
+      margin: 0 0 12px;
+      color: var(--main);
+      font-size: 22px;
+    }
+
+    .price-card p,
+    .price-card li {
+      color: var(--muted);
+    }
+
+    .price-card ul {
+      padding-left: 1.2em;
+      margin-bottom: 0;
+    }
+
+    .info-box {
+      background: var(--white);
+      padding: 32px;
+      border-radius: 14px;
+      max-width: 840px;
+      margin: 0 auto;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    }
+
+    .info-box dl {
+      margin: 0;
+    }
+
+    .info-box dt {
+      font-weight: bold;
+      color: var(--main);
+      margin-top: 18px;
+    }
+
+    .info-box dt:first-child {
+      margin-top: 0;
+    }
+
+    .info-box dd {
+      margin-left: 0;
+      color: var(--muted);
+    }
+
+    .notice {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 28px 32px;
+      border-left: 4px solid var(--sub);
+      background: rgba(255, 255, 255, 0.78);
+      border-radius: 12px;
+    }
+
+    .notice p {
+      margin: 0 0 14px;
+    }
+
+    .notice p:last-child {
+      margin-bottom: 0;
+    }
+
+    .related-activity {
+      background: #fbfaf6;
+    }
+
+    .profile-activity-box {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 34px;
+      align-items: center;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    }
+
+    .business-card-images {
+      display: grid;
+      gap: 16px;
+    }
+
+    .business-card-images img {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+      background: var(--white);
+    }
+
+    .profile-activity-text h3 {
+      margin: 0 0 10px;
+      color: var(--main);
+      font-size: 24px;
+      font-weight: normal;
+      letter-spacing: 0.08em;
+    }
+
+    .profile-activity-text .role {
+      margin: 0 0 18px;
+      color: var(--sub);
+      font-family: sans-serif;
+      font-size: 14px;
+    }
+
+    .profile-activity-text p {
+      margin: 0 0 14px;
+      color: var(--muted);
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 14px;
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    details {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 18px 22px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+    }
+
+    summary {
+      cursor: pointer;
+      color: var(--main);
+      font-weight: bold;
+      font-size: 17px;
+    }
+
+    details p {
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    .english-guide {
+      background: var(--soft);
+    }
+
+    .cta {
+      text-align: center;
+      background: var(--main);
+      color: var(--white);
+    }
+
+    .cta .section-title span,
+    .cta .section-title h2 {
+      color: var(--white);
+    }
+
+    .cta p {
+      max-width: 760px;
+      margin: 0 auto 28px;
+      font-size: 17px;
+    }
+
+    .cta .btn {
+      background: var(--white);
+      color: var(--main);
+    }
+
+    .cta .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 1px solid var(--white);
+    }
+
+    footer {
+      background: var(--main-dark);
+      color: var(--white);
+      text-align: center;
+      padding: 34px 24px;
+      font-size: 14px;
+    }
+
+    footer p {
+      margin: 4px 0;
+    }
+
+    @media (max-width: 900px) {
+      .two-column,
+      .two-column.reverse,
+      .flow-layout,
+      .price-grid,
+      .profile-activity-box {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .cards,
+      .photo-grid,
+      .cards.single {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .header-inner {
+        display: block;
+        text-align: center;
+        padding: 12px 18px;
+      }
+
+      .site-title {
+        font-size: 20px;
+      }
+
+      .site-nav {
+        margin-top: 10px;
+        justify-content: center;
+        gap: 10px 12px;
+        font-size: 13px;
+      }
+
+      .hero {
+        min-height: 360px;
+        padding: 64px 20px 58px;
+        background-position: center center;
+      }
+
+      .hero-sub {
+        font-size: 14px;
+      }
+
+      .hero h1 {
+        font-size: clamp(30px, 8vw, 44px);
+      }
+
+      .hero-copy {
+        font-size: 16px;
+      }
+
+      section {
+        padding: 64px 20px;
+      }
+
+      .section-title h2 {
+        font-size: 26px;
+      }
+
+      .photo-card {
+        min-height: 260px;
+      }
+
+      .flow-item {
+        grid-template-columns: 1fr;
+      }
+
+      .info-box,
+      .notice,
+      .profile-activity-box {
+        padding: 26px;
+      }
+    }
+  
+
+    .hotoke-hero{background:var(--main);color:#fff;text-align:center;padding:56px 20px 48px}
+    .hotoke-hero h1{margin:6px 0 12px;font-size:30px;letter-spacing:.08em}
+    .hotoke-hero p{margin:0 auto;max-width:640px;opacity:.95}
+    .hotoke-wrap{max-width:1000px;margin:0 auto;padding:40px 20px}
+    .hotoke-wrap h2{color:var(--main);font-size:22px;border-left:5px solid var(--sub);padding-left:12px;margin:40px 0 18px}
+    .hotoke-note{font-size:14px;color:var(--muted)}
+    .hotoke-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+    .hotoke-card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:block}
+    .hotoke-card img,.hotoke-card .noimg{width:100%;aspect-ratio:1/1;object-fit:cover}
+    .hotoke-card .noimg{background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px}
+    .hotoke-card b{display:block;padding:8px 10px 0;color:var(--main)}
+    .hotoke-card span{display:block;padding:0 10px 10px;font-size:13px;color:var(--muted);line-height:1.5}
+    .hotoke-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;margin:0 0 22px;display:grid;grid-template-columns:240px 1fr;gap:22px;scroll-margin-top:80px}
+    .hotoke-item img,.hotoke-item .noimg{width:100%;border-radius:8px;aspect-ratio:1/1;object-fit:cover}
+    .hotoke-item .noimg{background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px}
+    .hotoke-item h3{margin:0 0 4px;color:var(--main);font-size:21px}
+    .hotoke-item .one{margin:0 0 10px;color:var(--sub);font-weight:bold}
+    .hotoke-item h4{margin:12px 0 2px;font-size:15px;color:var(--main)}
+    .hotoke-item p{margin:0 0 6px}
+    .hotoke-item .where{font-size:14px;color:var(--muted);margin-top:10px}
+    .hotoke-item .yt{margin-top:12px;aspect-ratio:16/9;width:100%}
+    .hotoke-item .yt iframe{width:100%;height:100%;border:0;border-radius:8px}
+    .tag{display:inline-block;font-size:12px;background:var(--soft);color:var(--sub);border-radius:20px;padding:1px 10px;margin-left:6px;vertical-align:middle}
+    .steps{counter-reset:s;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+    .steps li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px}
+    .steps li b{color:var(--main)}
+    .steps li b::before{counter-increment:s;content:counter(s) ". "}
+    .line-box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;text-align:center}
+    .line-btn{display:inline-block;background:#06c755;color:#fff;border-radius:30px;padding:10px 26px;font-weight:bold;margin-top:8px}
+    .en{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;font-family:Georgia,serif}
+    @media (max-width:700px){.hotoke-item{grid-template-columns:1fr}.hotoke-item img,.hotoke-item .noimg{max-width:320px}}
+
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="site-title" href="index-en.html">Chozenji</a>
+
+      <nav class="site-nav">
+        <a href="index-en.html#about">About Chozenji</a>
+        <a href="hotoke-en.html" class="current">The Buddhas</a>
+        <a href="zazen-en.html">Zazen</a>
+        <a href="kuyo-en.html">Memorial Services</a>
+        <a href="grave-en.html">Memorial Grave</a>
+        <a href="access-en.html">Access</a>
+        <a href="contact-en.html">Contact</a>
+        <a class="language-link" href="hotoke.html">日本語</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hotoke-hero">
+      <p>Chozenji Temple, Takashima, Shiga</p>
+      <h1>The Buddhas of Chozenji</h1>
+      <p>Thank you for reading our sign.<br>Here we introduce the Buddhas of Chozenji, one by one. Knowing why each one looks the way it does makes your visit a little more fun.</p>
+    </section>
+
+    <div class="hotoke-wrap">
+      <h2>All the Buddhas</h2>
+      <p class="hotoke-note">Tap one to read its story. Then walk around the grounds and find the real one.</p>
+      <div class="hotoke-grid">
+          <a class="hotoke-card" href="#kannon"><img src="images/hotoke/kannon.jpg" alt="The Golden Kannon at Chozenji" loading="lazy" /><b>The Golden Kannon</b><span>The Buddha who hears the voices of the world</span></a>
+          <a class="hotoke-card" href="#sanjusan"><img src="images/hotoke/sanjusan.jpg" alt="The 33 Kannon at Chozenji" loading="lazy" /><b>The 33 Kannon</b><span>Kannon in 33 forms</span></a>
+          <a class="hotoke-card" href="#rokujizo"><img src="images/hotoke/rokujizo.jpg" alt="The Six Jizo at Chozenji" loading="lazy" /><b>The Six Jizo</b><span>Watching over all six worlds</span></a>
+          <a class="hotoke-card" href="#nio"><img src="images/hotoke/nio.jpg" alt="The Nio Guardians at Chozenji" loading="lazy" /><b>The Nio Guardians</b><span>Guarding the gate with "A" and "Un"</span></a>
+          <a class="hotoke-card" href="#kobouzu"><img src="images/hotoke/kobouzu.jpg" alt="The Little Monk at Chozenji" loading="lazy" /><b>The Little Monk</b><span>Cleaning is practice too</span></a>
+          <a class="hotoke-card" href="#kaeru"><img src="images/hotoke/kaeru.jpg" alt="The Stone Frogs at Chozenji" loading="lazy" /><b>The Stone Frogs</b><span>Welcoming visitors at the gate</span></a>
+          <a class="hotoke-card" href="#hotei"><div class="noimg">Photo coming soon</div><b>Hotei</b><span>The laughing monk with a big belly</span></a>
+          <a class="hotoke-card" href="#senju"><img src="images/hotoke/senju.jpg" alt="Thousand-Armed Kannon at Chozenji" loading="lazy" /><b>Thousand-Armed Kannon</b><span>A thousand hands, leaving no one behind</span></a>
+          <a class="hotoke-card" href="#aizen"><img src="images/hotoke/aizen.jpg" alt="Aizen Myoo at Chozenji" loading="lazy" /><b>Aizen Myoo</b><span>Turning strong desire into the power for awakening</span></a>
+          <a class="hotoke-card" href="#shaka"><img src="images/hotoke/shaka.jpg" alt="The Fasting Buddha at Chozenji" loading="lazy" /><b>The Fasting Buddha</b><span>Trying too hard did not lead to awakening</span></a>
+          <a class="hotoke-card" href="#binzuru"><img src="images/hotoke/binzuru.jpg" alt="Binzuru at Chozenji" loading="lazy" /><b>Binzuru</b><span>The disciple who sits outside after a scolding</span></a>
+          <a class="hotoke-card" href="#daruma"><img src="images/hotoke/daruma.jpg" alt="Daruma at Chozenji" loading="lazy" /><b>Daruma</b><span>Nine years facing a wall</span></a>
+      </div>
+
+      <h2>Outside</h2>
+        <article class="hotoke-item" id="kannon">
+          <div><img src="images/hotoke/kannon.jpg" alt="The Golden Kannon at Chozenji" loading="lazy" /></div>
+          <div>
+            <h3>The Golden Kannon<span class="tag">Outside</span></h3>
+            <p class="one">The Buddha who hears the voices of the world</p>
+            <h4>Why this form</h4><p>Kannon (Avalokiteshvara) is the Buddha who watches over the voices of the world and goes to help those in need. Our Kannon is a standing golden figure holding a jewel (hoju) in the left hand. The jewel stands for the Buddha's teachings: a treasure that never runs out, however much you use it.</p><h4>Role</h4><p>Kannon is said to change form to match each person: a child for a child, an elder for an elder. There are 33 such forms, which is why so many Kannon pilgrimages in Japan have "33" in their name.</p>
+            <p class="where">Where: Near the gate, on top of the stone wall. The landmark of the temple</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="sanjusan">
+          <div><img src="images/hotoke/sanjusan.jpg" alt="The 33 Kannon at Chozenji" loading="lazy" /></div>
+          <div>
+            <h3>The 33 Kannon<span class="tag">Outside</span></h3>
+            <p class="one">Kannon in 33 forms</p>
+            <h4>Why this form</h4><p>A line of Kannon statues stands along the road. In the Lotus Sutra, Kannon takes 33 different forms to help people. Here those 33 forms stand one by one.</p><h4>Role</h4><p>Long ago, people made pilgrimages to 33 distant Kannon temples (such as the Saigoku 33 Temples). Some temples placed 33 Kannon on their grounds so that people who could not travel far could still pay their respects.</p>
+            <p class="where">Where: Along the road in front of the temple</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="rokujizo">
+          <div><img src="images/hotoke/rokujizo.jpg" alt="The Six Jizo at Chozenji" loading="lazy" /></div>
+          <div>
+            <h3>The Six Jizo<span class="tag">Outside</span></h3>
+            <p class="one">Watching over all six worlds</p>
+            <h4>Why this form</h4><p>Six Jizo statues stand side by side. Buddhism describes six worlds of wandering (hell, hungry ghosts, animals, fighting spirits, humans and heavenly beings). Whichever world you wander into, a Jizo is there. That is why there are six.</p><h4>Role</h4><p>Jizo was entrusted with watching over everyone in the long time between the Buddha's passing and the coming of the next Buddha (Maitreya). Jizo is also loved as the protector of children, and people dress the statues in red bibs.</p>
+            <p class="where">Where: In front of the stone wall, wearing red bibs</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="nio">
+          <div><img src="images/hotoke/nio.jpg" alt="The Nio Guardians at Chozenji" loading="lazy" /></div>
+          <div>
+            <h3>The Nio Guardians<span class="tag">Outside</span></h3>
+            <p class="one">Guarding the gate with "A" and "Un"</p>
+            <h4>Why this form</h4><p>Two powerful guardians protect the entrance of the temple. Their proper name is Kongo Rikishi. One has an open mouth (agyo), the other a closed mouth (ungyo). "A" is the first sound and "Un" the last, so together they stand for everything from beginning to end. The Japanese phrase "a-un no kokyu" (perfect harmony between two people) comes from them.</p><h4>Role</h4><p>Gatekeepers who protect the Buddha's teachings and the temple.</p>
+            <p class="where">Where: In front of the main hall, a pair in bronze</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="kobouzu">
+          <div><img src="images/hotoke/kobouzu.jpg" alt="The Little Monk at Chozenji" loading="lazy" /></div>
+          <div>
+            <h3>The Little Monk<span class="tag">Outside</span></h3>
+            <p class="one">Cleaning is practice too</p>
+            <h4>Why this form</h4><p>A statue of a young monk in training, holding a broom. He has no name.</p><h4>Role</h4><p>In Zen temples, cleaning (samu) is an important part of practice. Sweeping the garden is a time to settle the mind, just like zazen.</p>
+            <p class="where">Where: In the garden, broom in hand, as always</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="kaeru">
+          <div><img src="images/hotoke/kaeru.jpg" alt="The Stone Frogs at Chozenji" loading="lazy" /></div>
+          <div>
+            <h3>The Stone Frogs<span class="tag">Outside</span></h3>
+            <p class="one">Welcoming visitors at the gate</p>
+            <h4>Why this form</h4><p>Large stone frogs sit in front of the gate. In Japanese, "kaeru" means both "frog" and "to return", so frogs are placed in many places as a wish to "return home safely" and to "grow young again" (wakagaeru).</p><h4>Role</h4><p>They welcome those who arrive and see off those who leave.</p>
+            <p class="where">Where: In front of the gate and in front of the main hall</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="hotei">
+          <div><div class="noimg">Photo coming soon</div></div>
+          <div>
+            <h3>Hotei<span class="tag">Outside</span></h3>
+            <p class="one">The laughing monk with a big belly</p>
+            <h4>Why this form</h4><p>A big belly and a big bag. It is said that in old China there was a monk who walked through the towns with a single bag, laughing with the people. That is Hotei. He is also known as one of the Seven Lucky Gods.</p><h4>Role</h4><p>With his ever-smiling face, he shows a generous heart that does not cling to things.</p>
+            <p class="where">Where: Somewhere you cannot see from the entrance. Walk around the grounds and look for him</p>
+          </div>
+        </article>
+
+      <h2>In the Hall</h2>
+        <article class="hotoke-item" id="senju">
+          <div><img src="images/hotoke/senju.jpg" alt="Thousand-Armed Kannon at Chozenji" loading="lazy" /></div>
+          <div>
+            <h3>Thousand-Armed Kannon<span class="tag">Hall</span></h3>
+            <p class="one">A thousand hands, leaving no one behind</p>
+            <h4>Why this form</h4><p>A Kannon with many arms. The thousand hands show the wish to help everyone without leaving a single person behind. Many of these statues have an eye in each palm, meaning "to notice, and to reach out a hand". Most statues actually show a thousand with about 40 arms.</p><h4>Role</h4><p>This is the form in which Kannon's wish to help appears most strongly.</p>
+            <p class="where">Where: The golden standing figure at the back of the hall, and the wooden carving on the veranda (with arms spread in a circle)</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="aizen">
+          <div><img src="images/hotoke/aizen.jpg" alt="Aizen Myoo at Chozenji" loading="lazy" /></div>
+          <div>
+            <h3>Aizen Myoo<span class="tag">Hall</span></h3>
+            <p class="one">Turning strong desire into the power for awakening</p>
+            <h4>Why this form</h4><p>A fierce-faced figure with a red body, holding a bow and arrow. The Myoo are a group of Buddhist figures who guide people with fierce faces.</p><h4>Role</h4><p>Aizen is said not to erase strong feelings such as love and longing, but to turn them into power that leads toward awakening. The red body shows that burning feeling.</p>
+            <p class="where">Where: At the front of the hall, a red seated figure</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="shaka">
+          <div><img src="images/hotoke/shaka.jpg" alt="The Fasting Buddha at Chozenji" loading="lazy" /></div>
+          <div>
+            <h3>The Fasting Buddha<span class="tag">Hall</span></h3>
+            <p class="one">Trying too hard did not lead to awakening</p>
+            <h4>Why this form</h4><p>Before his awakening, the Buddha spent six years in harsh practice, cutting his food down to almost nothing. This statue shows him at that time. That is why he is so thin you can see his bones.</p><h4>Role</h4><p>This form tells us that "trying too hard did not lead to awakening". The Buddha gave up this practice, accepted rice porridge from a village girl named Sujata, recovered his strength, and then sat under the Bodhi tree and awakened. The Middle Way, which avoids extremes, began here.</p>
+            <p class="where">Where: On the veranda of the hall, a black seated figure</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="binzuru">
+          <div><img src="images/hotoke/binzuru.jpg" alt="Binzuru at Chozenji" loading="lazy" /></div>
+          <div>
+            <h3>Binzuru<span class="tag">Hall</span></h3>
+            <p class="one">The disciple who sits outside after a scolding</p>
+            <h4>Why this form</h4><p>Binzuru (Pindola) was one of the Buddha's disciples. Some say his face is red because he loved sake.</p><h4>Role</h4><p>He was a very gifted disciple, but the story goes that he showed off his powers in public and was scolded by the Buddha. That is why he is often placed outside the hall, on the veranda. There is also a custom of rubbing the part of his body that matches the part of yours that hurts (nade-botoke, the "rubbing Buddha").</p>
+            <p class="where">Where: On the veranda, a reddish-brown seated figure</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="daruma">
+          <div><img src="images/hotoke/daruma.jpg" alt="Daruma at Chozenji" loading="lazy" /></div>
+          <div>
+            <h3>Daruma<span class="tag">Hall</span></h3>
+            <p class="one">Nine years facing a wall</p>
+            <h4>Why this form</h4><p>Bodhidharma, the monk who brought the teaching of zazen (Zen) from India to China. He is said to have sat in zazen facing the wall of a cave for nine years. The limbless "daruma" doll comes from this figure who kept sitting.</p><h4>Role</h4><p>The beginning of the Zen teaching. Chozenji, a Soto Zen temple, belongs to this stream of Zen.</p>
+            <p class="where">Where: On the veranda: a wooden carving seated on a rock, and a carved bearded face wearing large prayer beads</p>
+          </div>
+        </article>
+
+      <h2 id="omairi">How to visit</h2>
+      <p class="hotoke-note">There are no difficult rules. Just these four steps.</p>
+      <ol class="steps">
+        <li><b>Bow at the gate</b><br>Bow lightly before you enter the temple</li>
+        <li><b>Put your hands together</b><br>In front of a Buddha, press your palms together at your chest (gassho)</li>
+        <li><b>Say a word in your heart</b><br>A simple "Thank you for having me" is enough</li>
+        <li><b>Bow when you leave</b><br>Bow lightly again on your way out</li>
+      </ol>
+      <p class="hotoke-note">If you take photos, please do not disturb other visitors.</p>
+
+      <p style="margin-top:36px;text-align:center"><a class="btn btn-outline" href="index-en.html">Chozenji Home</a>　<a class="btn btn-outline" href="zazen-en.html">Zazen</a>　<a class="btn btn-outline" href="access-en.html">Access</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Chozenji Temple</p>
+    <p>581 Koaraji, Makino-cho, Takashima, Shiga 520-1803, Japan</p>
+    <p>&copy; Chozenji. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

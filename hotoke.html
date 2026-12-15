@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>/* 古い住所（github.io/chozenji）で開かれたら、新しい住所の同じページへ移す（2026年10月1日、Cloudflare Pagesへ移した） */if(/\.github\.io$/.test(location.hostname)){location.replace("https://chozenji.pages.dev/"+location.pathname.replace(/^\/chozenji\/?/,"")+location.search+location.hash);}</script>
+  <link rel="canonical" href="https://chozenji.pages.dev/hotoke" />
+
+  <title>仏さまのお話 | 長善寺</title>
+  <meta name="description" content="滋賀県高島市マキノ町の長善寺にいる仏さまを、1体ずつ紹介します。姿の「なんで？」を知ると、お参りが少し楽しくなります。" />
+
+  <style>
+    :root {
+      --main: #2f4f3f;
+      --main-dark: #243b30;
+      --sub: #8a6f45;
+      --bg: #f7f4ee;
+      --white: #ffffff;
+      --text: #2b2b2b;
+      --muted: #666666;
+      --line: rgba(0, 0, 0, 0.08);
+      --soft: #eee6da;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.8;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(8px);
+    }
+
+    .header-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .site-title {
+      font-size: 22px;
+      font-weight: bold;
+      letter-spacing: 0.12em;
+      color: var(--main);
+      white-space: nowrap;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 14px;
+      font-family: sans-serif;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .site-nav a {
+      color: var(--text);
+      padding-bottom: 3px;
+      border-bottom: 1px solid transparent;
+    }
+
+    .site-nav a:hover,
+    .site-nav a.current {
+      color: var(--sub);
+      border-bottom: 1px solid var(--sub);
+    }
+
+    .site-nav .language-link {
+      padding: 5px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--white);
+      color: var(--main);
+    }
+
+    .site-nav .language-link:hover {
+      background: var(--main);
+      color: var(--white);
+      border-color: var(--main);
+    }
+
+    .hero {
+      min-height: 430px;
+      padding: 86px 24px 78px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--white);
+      background:
+        linear-gradient(rgba(28, 43, 34, 0.50), rgba(28, 43, 34, 0.58)),
+        url("images/zazen-hero.jpg") center center / cover no-repeat;
+    }
+
+    .hero-content {
+      max-width: 880px;
+    }
+
+    .hero-sub {
+      font-size: 15px;
+      letter-spacing: 0.18em;
+      margin-bottom: 14px;
+      font-family: sans-serif;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 6vw, 64px);
+      margin: 0 0 18px;
+      letter-spacing: 0.12em;
+      font-weight: normal;
+    }
+
+    .hero-copy {
+      font-size: 18px;
+      margin: 0 auto 32px;
+      max-width: 760px;
+      line-height: 2;
+    }
+
+    .button-area {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 26px;
+      border-radius: 999px;
+      background: var(--white);
+      color: var(--main);
+      font-weight: bold;
+      font-family: sans-serif;
+      border: 1px solid transparent;
+    }
+
+    .btn:hover {
+      opacity: 0.88;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 1px solid var(--white);
+    }
+
+    .btn-green {
+      background: var(--main);
+      color: var(--white);
+    }
+
+    section {
+      padding: 80px 24px;
+      scroll-margin-top: 90px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-title span {
+      display: block;
+      color: var(--sub);
+      font-size: 13px;
+      letter-spacing: 0.18em;
+      font-family: sans-serif;
+      margin-bottom: 8px;
+    }
+
+    .section-title h2 {
+      font-size: 30px;
+      margin: 0;
+      font-weight: normal;
+      letter-spacing: 0.12em;
+      color: var(--main);
+    }
+
+    .lead {
+      max-width: 780px;
+      margin: 0 auto;
+      text-align: center;
+      font-size: 17px;
+    }
+
+    .two-column {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .two-column.reverse {
+      grid-template-columns: 1.1fr 1fr;
+    }
+
+    .text-block {
+      font-size: 17px;
+    }
+
+    .text-block p {
+      margin-top: 0;
+      margin-bottom: 18px;
+    }
+
+    .photo-card {
+      position: relative;
+      min-height: 340px;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      background: var(--soft);
+    }
+
+    .photo-card.tall {
+      min-height: 460px;
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 100%;
+      min-height: inherit;
+      object-fit: cover;
+    }
+
+    .photo-card.contain img {
+      object-fit: contain;
+      background: #111111;
+    }
+
+    .photo-label {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      margin: 0;
+      padding: 10px 16px;
+      background: rgba(255, 255, 255, 0.88);
+      color: var(--main);
+      font-size: 13px;
+      font-family: sans-serif;
+      letter-spacing: 0.08em;
+    }
+
+    .photo-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 34px;
+    }
+
+    .photo-figure {
+      margin: 0;
+      background: var(--white);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    }
+
+    .photo-figure img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+
+    .photo-figure.contain img {
+      object-fit: contain;
+      background: #111111;
+    }
+
+    .photo-figure figcaption {
+      padding: 14px 18px 18px;
+      color: var(--muted);
+      font-size: 14px;
+      font-family: sans-serif;
+      line-height: 1.7;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--white);
+      padding: 28px;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: var(--main);
+      font-size: 21px;
+    }
+
+    .card p {
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    .flow-layout {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .flow {
+      display: grid;
+      gap: 18px;
+    }
+
+    .flow-item {
+      display: grid;
+      grid-template-columns: 64px 1fr;
+      gap: 18px;
+      background: var(--white);
+      padding: 22px;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    }
+
+    .flow-number {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--main);
+      color: var(--white);
+      font-family: sans-serif;
+      font-weight: bold;
+    }
+
+    .flow-item h3 {
+      margin: 0 0 8px;
+      color: var(--main);
+      font-size: 20px;
+    }
+
+    .flow-item p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .price-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 34px;
+    }
+
+    .price-card {
+      background: var(--white);
+      padding: 32px;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+      border-top: 4px solid var(--main);
+    }
+
+    .price-card h3 {
+      margin: 0 0 12px;
+      color: var(--main);
+      font-size: 22px;
+    }
+
+    .price-card p,
+    .price-card li {
+      color: var(--muted);
+    }
+
+    .price-card ul {
+      padding-left: 1.2em;
+      margin-bottom: 0;
+    }
+
+    .info-box {
+      background: var(--white);
+      padding: 32px;
+      border-radius: 14px;
+      max-width: 840px;
+      margin: 0 auto;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    }
+
+    .info-box dl {
+      margin: 0;
+    }
+
+    .info-box dt {
+      font-weight: bold;
+      color: var(--main);
+      margin-top: 18px;
+    }
+
+    .info-box dt:first-child {
+      margin-top: 0;
+    }
+
+    .info-box dd {
+      margin-left: 0;
+      color: var(--muted);
+    }
+
+    .notice {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 28px 32px;
+      border-left: 4px solid var(--sub);
+      background: rgba(255, 255, 255, 0.78);
+      border-radius: 12px;
+    }
+
+    .notice p {
+      margin: 0 0 14px;
+    }
+
+    .notice p:last-child {
+      margin-bottom: 0;
+    }
+
+    .related-activity {
+      background: #fbfaf6;
+    }
+
+    .profile-activity-box {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 34px;
+      align-items: center;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    }
+
+    .business-card-images {
+      display: grid;
+      gap: 16px;
+    }
+
+    .business-card-images img {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+      background: var(--white);
+    }
+
+    .profile-activity-text h3 {
+      margin: 0 0 10px;
+      color: var(--main);
+      font-size: 24px;
+      font-weight: normal;
+      letter-spacing: 0.08em;
+    }
+
+    .profile-activity-text .role {
+      margin: 0 0 18px;
+      color: var(--sub);
+      font-family: sans-serif;
+      font-size: 14px;
+    }
+
+    .profile-activity-text p {
+      margin: 0 0 14px;
+      color: var(--muted);
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 14px;
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    details {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 18px 22px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+    }
+
+    summary {
+      cursor: pointer;
+      color: var(--main);
+      font-weight: bold;
+      font-size: 17px;
+    }
+
+    details p {
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    .english-guide {
+      background: var(--soft);
+    }
+
+    .cta {
+      text-align: center;
+      background: var(--main);
+      color: var(--white);
+    }
+
+    .cta .section-title span,
+    .cta .section-title h2 {
+      color: var(--white);
+    }
+
+    .cta p {
+      max-width: 760px;
+      margin: 0 auto 28px;
+      font-size: 17px;
+    }
+
+    .cta .btn {
+      background: var(--white);
+      color: var(--main);
+    }
+
+    .cta .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 1px solid var(--white);
+    }
+
+    footer {
+      background: var(--main-dark);
+      color: var(--white);
+      text-align: center;
+      padding: 34px 24px;
+      font-size: 14px;
+    }
+
+    footer p {
+      margin: 4px 0;
+    }
+
+    @media (max-width: 900px) {
+      .two-column,
+      .two-column.reverse,
+      .flow-layout,
+      .price-grid,
+      .profile-activity-box {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .cards,
+      .photo-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .header-inner {
+        display: block;
+        text-align: center;
+        padding: 12px 18px;
+      }
+
+      .site-title {
+        font-size: 20px;
+      }
+
+      .site-nav {
+        margin-top: 10px;
+        justify-content: center;
+        gap: 10px 12px;
+        font-size: 13px;
+      }
+
+      .hero {
+        min-height: 360px;
+        padding: 64px 20px 58px;
+        background-position: center center;
+      }
+
+      .hero-sub {
+        font-size: 14px;
+      }
+
+      .hero h1 {
+        font-size: clamp(30px, 8vw, 44px);
+      }
+
+      .hero-copy {
+        font-size: 16px;
+      }
+
+      section {
+        padding: 64px 20px;
+      }
+
+      .section-title h2 {
+        font-size: 26px;
+      }
+
+      .photo-card {
+        min-height: 260px;
+      }
+
+      .flow-item {
+        grid-template-columns: 1fr;
+      }
+
+      .info-box,
+      .notice,
+      .profile-activity-box {
+        padding: 26px;
+      }
+    }
+  
+
+    .hotoke-hero{background:var(--main);color:#fff;text-align:center;padding:56px 20px 48px}
+    .hotoke-hero h1{margin:6px 0 12px;font-size:30px;letter-spacing:.08em}
+    .hotoke-hero p{margin:0 auto;max-width:640px;opacity:.95}
+    .hotoke-wrap{max-width:1000px;margin:0 auto;padding:40px 20px}
+    .hotoke-wrap h2{color:var(--main);font-size:22px;border-left:5px solid var(--sub);padding-left:12px;margin:40px 0 18px}
+    .hotoke-note{font-size:14px;color:var(--muted)}
+    .hotoke-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+    .hotoke-card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:block}
+    .hotoke-card img,.hotoke-card .noimg{width:100%;aspect-ratio:1/1;object-fit:cover}
+    .hotoke-card .noimg{background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px}
+    .hotoke-card b{display:block;padding:8px 10px 0;color:var(--main)}
+    .hotoke-card span{display:block;padding:0 10px 10px;font-size:13px;color:var(--muted);line-height:1.5}
+    .hotoke-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;margin:0 0 22px;display:grid;grid-template-columns:240px 1fr;gap:22px;scroll-margin-top:80px}
+    .hotoke-item img,.hotoke-item .noimg{width:100%;border-radius:8px;aspect-ratio:1/1;object-fit:cover}
+    .hotoke-item .noimg{background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px}
+    .hotoke-item h3{margin:0 0 4px;color:var(--main);font-size:21px}
+    .hotoke-item .one{margin:0 0 10px;color:var(--sub);font-weight:bold}
+    .hotoke-item h4{margin:12px 0 2px;font-size:15px;color:var(--main)}
+    .hotoke-item p{margin:0 0 6px}
+    .hotoke-item .where{font-size:14px;color:var(--muted);margin-top:10px}
+    .hotoke-item .yt{margin-top:12px;aspect-ratio:16/9;width:100%}
+    .hotoke-item .yt iframe{width:100%;height:100%;border:0;border-radius:8px}
+    .tag{display:inline-block;font-size:12px;background:var(--soft);color:var(--sub);border-radius:20px;padding:1px 10px;margin-left:6px;vertical-align:middle}
+    .steps{counter-reset:s;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+    .steps li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px}
+    .steps li b{color:var(--main)}
+    .steps li b::before{counter-increment:s;content:counter(s) ". "}
+    .line-box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;text-align:center}
+    .line-btn{display:inline-block;background:#06c755;color:#fff;border-radius:30px;padding:10px 26px;font-weight:bold;margin-top:8px}
+    .en{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;font-family:Georgia,serif}
+    @media (max-width:700px){.hotoke-item{grid-template-columns:1fr}.hotoke-item img,.hotoke-item .noimg{max-width:320px}}
+
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="site-title" href="index.html">長善寺</a>
+
+      <nav class="site-nav">
+        <a href="index.html#about">長善寺について</a>
+        <a href="hotoke.html" class="current">仏さまのお話</a>
+        <a href="zazen.html">座禅体験</a>
+        <a href="kuyo.html">法事・供養</a>
+        <a href="grave.html">永代供養墓</a>
+        <a href="access.html">アクセス</a>
+        <a href="contact.html">お問い合わせ</a>
+        <a class="language-link" href="hotoke-en.html">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hotoke-hero">
+      <p>滋賀県高島市・長善寺</p>
+      <h1>長善寺の仏さまのお話</h1>
+      <p>看板を読んでくださって、ありがとうございます。<br>長善寺の仏さまを、1体ずつ紹介します。姿の「なんで？」を知ると、お参りが少し楽しくなります。</p>
+    </section>
+
+    <div class="hotoke-wrap">
+      <h2>仏さまの一覧</h2>
+      <p class="hotoke-note">押すと、その仏さまのお話へ進みます。読んだら、境内を歩いて、本物を探してみてください。YouTubeの音声ガイドは、できた仏さまから足していきます。</p>
+      <div class="hotoke-grid">
+          <a class="hotoke-card" href="#kannon"><img src="images/hotoke/kannon.jpg" alt="長善寺の金の観音さま" loading="lazy" /><b>金の観音さま</b><span>世の中の声を聞く仏さま</span></a>
+          <a class="hotoke-card" href="#sanjusan"><img src="images/hotoke/sanjusan.jpg" alt="長善寺の三十三観音" loading="lazy" /><b>三十三観音</b><span>33の姿に変わる観音さま</span></a>
+          <a class="hotoke-card" href="#rokujizo"><img src="images/hotoke/rokujizo.jpg" alt="長善寺の六地蔵" loading="lazy" /><b>六地蔵</b><span>6つの世界で見守るお地蔵さま</span></a>
+          <a class="hotoke-card" href="#nio"><img src="images/hotoke/nio.jpg" alt="長善寺の仁王さま" loading="lazy" /><b>仁王さま</b><span>「あ」と「うん」で門を守る</span></a>
+          <a class="hotoke-card" href="#kobouzu"><img src="images/hotoke/kobouzu.jpg" alt="長善寺の小坊主くん" loading="lazy" /><b>小坊主くん</b><span>そうじも修行</span></a>
+          <a class="hotoke-card" href="#kaeru"><img src="images/hotoke/kaeru.jpg" alt="長善寺の石のカエル" loading="lazy" /><b>石のカエル</b><span>門の前で、お参りの人を迎える</span></a>
+          <a class="hotoke-card" href="#hotei"><div class="noimg">写真はこれから</div><b>布袋さん</b><span>大きなおなかで、笑っているお坊さん</span></a>
+          <a class="hotoke-card" href="#senju"><img src="images/hotoke/senju.jpg" alt="長善寺の千手観音" loading="lazy" /><b>千手観音</b><span>千の手で、だれひとりもらさない</span></a>
+          <a class="hotoke-card" href="#aizen"><img src="images/hotoke/aizen.jpg" alt="長善寺の愛染明王" loading="lazy" /><b>愛染明王</b><span>強い気持ちを、さとりの力に</span></a>
+          <a class="hotoke-card" href="#shaka"><img src="images/hotoke/shaka.jpg" alt="長善寺の修行中のお釈迦さま" loading="lazy" /><b>修行中のお釈迦さま</b><span>がんばりすぎても届かなかった</span></a>
+          <a class="hotoke-card" href="#binzuru"><img src="images/hotoke/binzuru.jpg" alt="長善寺のおびんずるさん" loading="lazy" /><b>おびんずるさん</b><span>叱られて、外に坐るお弟子</span></a>
+          <a class="hotoke-card" href="#daruma"><img src="images/hotoke/daruma.jpg" alt="長善寺の達磨さん" loading="lazy" /><b>達磨さん</b><span>壁に向かって9年</span></a>
+      </div>
+
+      <h2>外の仏さま</h2>
+        <article class="hotoke-item" id="kannon">
+          <div><img src="images/hotoke/kannon.jpg" alt="長善寺の金の観音さま" loading="lazy" /></div>
+          <div>
+            <h3>金の観音さま<span class="tag">外</span></h3>
+            <p class="one">世の中の声を聞く仏さま</p>
+            <h4>姿のなんで</h4><p>観音さまは、正しくは「観世音菩薩（かんぜおんぼさつ）」。世の中の声（音）を観て、困っている人のところへ行く仏さまです。長善寺の観音さまは金色の立ち姿で、左手に玉（宝珠・ほうじゅ）を持っています。宝珠は、仏さまの教えを、いくら使ってもなくならない宝にたとえたものです。</p><h4>役目</h4><p>観音さまは、相手に合わせて姿を変えると言われています。子どもには子どもの姿で、お年寄りにはお年寄りの姿で。その数は33。だから日本には「三十三」のつく観音さまのお参りが多くあります。</p>
+            <p class="where">どこにいる：山門のそば、石垣の上。お寺のいちばんの目じるしです</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="sanjusan">
+          <div><img src="images/hotoke/sanjusan.jpg" alt="長善寺の三十三観音" loading="lazy" /></div>
+          <div>
+            <h3>三十三観音<span class="tag">外</span></h3>
+            <p class="one">33の姿に変わる観音さま</p>
+            <h4>姿のなんで</h4><p>道ぞいに、観音さまが列になって並んでいます。お経（法華経）の中で、観音さまは33の姿に変わって人を助けると説かれています。その33の姿を、1体ずつ並べたものです。</p><h4>役目</h4><p>昔は、遠くの観音さまのお寺を33か所めぐるお参り（西国三十三所など）がありました。遠くまで行けない人のために、境内で33の観音さまにお参りできるようにしたお寺もあります。</p>
+            <p class="where">どこにいる：お寺の前の道ぞい</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="rokujizo">
+          <div><img src="images/hotoke/rokujizo.jpg" alt="長善寺の六地蔵" loading="lazy" /></div>
+          <div>
+            <h3>六地蔵<span class="tag">外</span></h3>
+            <p class="one">6つの世界で見守るお地蔵さま</p>
+            <h4>姿のなんで</h4><p>お地蔵さまが6体並んでいます。仏教では、迷いの世界を6つ（地獄・餓鬼・畜生・修羅・人・天）に分けて考えます。どの世界に迷っても、そこにお地蔵さまがいる。だから6体です。</p><h4>役目</h4><p>お地蔵さまは、お釈迦さまがいなくなってから、次の仏さま（弥勒菩薩）が来るまでの長いあいだ、みんなを見守る役目をまかされた仏さまです。子どもを守る仏さまとしても親しまれ、赤いよだれかけをかける習わしがあります。</p>
+            <p class="where">どこにいる：石垣の前。赤いよだれかけをかけて並んでいます</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="nio">
+          <div><img src="images/hotoke/nio.jpg" alt="長善寺の仁王さま" loading="lazy" /></div>
+          <div>
+            <h3>仁王さま<span class="tag">外</span></h3>
+            <p class="one">「あ」と「うん」で門を守る</p>
+            <h4>姿のなんで</h4><p>お寺の入口を守る2体の力強い仏さまです。正しくは「金剛力士（こんごうりきし）」。1体は口を開け（阿形・あぎょう）、もう1体は口を閉じています（吽形・うんぎょう）。「あ」は始まりの音、「うん」は終わりの音。2体で、すべてのものごとを表しています。「あうんの呼吸」のもとです。</p><h4>役目</h4><p>仏さまの教えと、お寺を守る門番です。</p>
+            <p class="where">どこにいる：本堂の前に、青銅の2体</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="kobouzu">
+          <div><img src="images/hotoke/kobouzu.jpg" alt="長善寺の小坊主くん" loading="lazy" /></div>
+          <div>
+            <h3>小坊主くん<span class="tag">外</span></h3>
+            <p class="one">そうじも修行</p>
+            <h4>姿のなんで</h4><p>ほうきを持った、修行中のお坊さんの像です。名前はありません。</p><h4>役目</h4><p>禅のお寺では、そうじも大事な修行です（作務・さむ）。ほうきで庭をはくことも、坐禅と同じように、心を整える時間だと考えます。</p>
+            <p class="where">どこにいる：庭で、今日もほうきを持っています</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="kaeru">
+          <div><img src="images/hotoke/kaeru.jpg" alt="長善寺の石のカエル" loading="lazy" /></div>
+          <div>
+            <h3>石のカエル<span class="tag">外</span></h3>
+            <p class="one">門の前で、お参りの人を迎える</p>
+            <h4>姿のなんで</h4><p>門の前に、大きな石のカエルがいます。「無事にかえる」「若がえる」の言葉にかけて、カエルの置物を置く習わしが、あちこちにあります。</p><h4>役目</h4><p>門の前で、来た人を迎え、帰る人を見送ります。</p>
+            <p class="where">どこにいる：門の前と、本堂の前</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="hotei">
+          <div><div class="noimg">写真はこれから</div></div>
+          <div>
+            <h3>布袋さん<span class="tag">外</span></h3>
+            <p class="one">大きなおなかで、笑っているお坊さん</p>
+            <h4>姿のなんで</h4><p>大きなおなかに、大きな袋。昔の中国に、袋ひとつを持って町を歩き、人々と笑って過ごしたお坊さんがいたと伝わっています。それが布袋さんです。七福神のひとりとしても知られています。</p><h4>役目</h4><p>いつも笑っている姿で、こだわらない、おおらかな心を伝えています。</p>
+            <p class="where">どこにいる：玄関からは見えないところ。境内を歩いて、探してみてください</p>
+          </div>
+        </article>
+
+      <h2>お堂の仏さま</h2>
+        <article class="hotoke-item" id="senju">
+          <div><img src="images/hotoke/senju.jpg" alt="長善寺の千手観音" loading="lazy" /></div>
+          <div>
+            <h3>千手観音<span class="tag">お堂</span></h3>
+            <p class="one">千の手で、だれひとりもらさない</p>
+            <h4>姿のなんで</h4><p>たくさんの手を持つ観音さまです。千の手で、だれひとりもらさずに助けたい、という心を表しています。手のひらに目がある姿も多く、これは「見つけて、手をさしのべる」ことを表しています。実際の像は、40本ほどの手で千を表していることが多いです。</p><h4>役目</h4><p>観音さまの「助けたい」が、いちばん大きく表れた姿です。</p>
+            <p class="where">どこにいる：お堂の奥の金色の立像と、縁側の木彫りの像（手が丸く広がる）</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="aizen">
+          <div><img src="images/hotoke/aizen.jpg" alt="長善寺の愛染明王" loading="lazy" /></div>
+          <div>
+            <h3>愛染明王<span class="tag">お堂</span></h3>
+            <p class="one">強い気持ちを、さとりの力に</p>
+            <h4>姿のなんで</h4><p>体が赤く、弓と矢を持った、こわい顔の仏さまです。明王（みょうおう）は、こわい顔で人を導く仏さまのなかまです。</p><h4>役目</h4><p>人の「好き」「ほしい」という強い気持ちを、なくすのではなく、さとりに向かう力に変える仏さまだと言われています。赤い体は、その燃えるような気持ちを表しています。</p>
+            <p class="where">どこにいる：お堂の手前に、赤い坐像</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="shaka">
+          <div><img src="images/hotoke/shaka.jpg" alt="長善寺の修行中のお釈迦さま" loading="lazy" /></div>
+          <div>
+            <h3>修行中のお釈迦さま<span class="tag">お堂</span></h3>
+            <p class="one">がんばりすぎても届かなかった</p>
+            <h4>姿のなんで</h4><p>お釈迦さまは、さとりをひらく前、6年ものあいだ、食べるものをぎりぎりまで減らす、きびしい修行をしていました。この像は、そのころの姿です。骨が見えるほどやせているのは、そのためです。</p><h4>役目</h4><p>この姿は、「がんばりすぎても、さとりには届かなかった」ことを伝えています。お釈迦さまは、この修行をやめて、村の娘スジャータがさし出したおかゆを口にし、体を整えてから、菩提樹の下で坐って、さとりをひらきました。かたよらない真ん中の道（中道）は、ここから始まります。</p>
+            <p class="where">どこにいる：お堂の縁側に、黒い坐像</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="binzuru">
+          <div><img src="images/hotoke/binzuru.jpg" alt="長善寺のおびんずるさん" loading="lazy" /></div>
+          <div>
+            <h3>おびんずるさん<span class="tag">お堂</span></h3>
+            <p class="one">叱られて、外に坐るお弟子</p>
+            <h4>姿のなんで</h4><p>お釈迦さまのお弟子のひとり、賓頭盧尊者（びんずるそんじゃ）です。赤い顔をしているのは、お酒が好きだったからだ、という話も伝わっています。</p><h4>役目</h4><p>とても力のあるお弟子でしたが、その力を人前で見せびらかして、お釈迦さまに叱られた、という話があります。そのため、お堂の中ではなく外（縁側など）にいることが多い仏さまです。体の悪いところと同じところをなでる「なでぼとけ」の習わしもあります。</p>
+            <p class="where">どこにいる：縁側に、赤茶色の坐像</p>
+          </div>
+        </article>
+        <article class="hotoke-item" id="daruma">
+          <div><img src="images/hotoke/daruma.jpg" alt="長善寺の達磨さん" loading="lazy" /></div>
+          <div>
+            <h3>達磨さん<span class="tag">お堂</span></h3>
+            <p class="one">壁に向かって9年</p>
+            <h4>姿のなんで</h4><p>インドから中国へ、坐禅の教え（禅）を伝えたお坊さんです。洞窟で壁に向かって9年坐禅を続けた（面壁九年・めんぺきくねん）と言われています。手足のない「だるま」の人形は、この坐り続けた姿からきています。</p><h4>役目</h4><p>禅の教えの、はじまりの人です。長善寺の曹洞宗も、この禅の流れにあります。</p>
+            <p class="where">どこにいる：縁側に、岩に坐った木彫りの像と、大きな数珠をかけた、ひげの顔の木彫り</p>
+          </div>
+        </article>
+
+      <h2 id="omairi">お参りの仕方</h2>
+      <p class="hotoke-note">むずかしい決まりはありません。この4つだけ。</p>
+      <ol class="steps">
+        <li><b>山門で、一礼</b><br>お寺に入る前に、軽く頭を下げます</li>
+        <li><b>仏さまの前で、手を合わせる</b><br>胸の前で手のひらを合わせます（合掌・がっしょう）</li>
+        <li><b>心の中で、ひとこと</b><br>「ここに来られました」のあいさつだけでも大丈夫です</li>
+        <li><b>最後に、一礼</b><br>帰るときも、軽く頭を下げます</li>
+      </ol>
+      <p class="hotoke-note">写真は、ほかの方のお参りのじゃまにならないようにお願いします。</p>
+
+      <h2>仏像紹介アニメもやっています</h2>
+      <div class="line-box">
+        <p>長善寺をモデルにした、仏さまのアニメを作っています。<br>新しいお話や、お寺の季節のお知らせは、公式LINEでお届けします。</p>
+        <a class="line-btn" href="https://lin.ee/FKUeKVH" target="_blank" rel="noopener">LINEで友だち追加</a>
+      </div>
+
+      <h2 id="english">English</h2>
+      <div class="en">
+        <p><b>The Golden Kannon</b> — Kannon (Avalokiteshvara) is the Buddha who hears the voices of the world and goes to help those in need. Our golden Kannon stands near the gate, holding a jewel that stands for teachings that never run out.</p>
+        <p><b>How to visit</b> — Bow at the gate, put your hands together in front of a Buddha, say hello in your heart, and bow again when you leave.</p>
+        <p style="text-align:center"><a class="btn btn-outline" href="hotoke-en.html">Read all the Buddhas in English</a></p>
+      </div>
+
+      <p style="margin-top:36px;text-align:center"><a class="btn btn-outline" href="index.html">長善寺のトップへ</a>　<a class="btn btn-outline" href="zazen.html">座禅体験</a>　<a class="btn btn-outline" href="access.html">アクセス</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>長善寺</p>
+    <p>〒520-1803 滋賀県高島市マキノ町小荒路581</p>
+    <p>&copy; Chozenji. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
