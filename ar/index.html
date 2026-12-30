@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<title>長善寺の観音さま のぞいてみる</title>
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:#1a2150;color:#fff;font-family:"Hiragino Maru Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;-webkit-text-size-adjust:100%}
+#ba{position:fixed;inset:0;overflow:hidden}
+video{position:absolute;max-width:none}
+#kan{position:absolute;left:0;top:0;width:1030px;height:2130px;transform-origin:0 0;visibility:hidden;pointer-events:none;will-change:transform}
+#kan img{position:absolute;left:114px;top:-211px;width:1209px;height:2692px;max-width:none;clip-path:inset(100% 0 0 0);transition:opacity .5s}
+#kan.deru img{clip-path:inset(0 0 0 0);transition:clip-path 2.2s cubic-bezier(.3,.1,.2,1),opacity .5s}
+#kan::before{content:"";position:absolute;left:-260px;top:-420px;width:1720px;height:2900px;background:radial-gradient(closest-side,#fffbe9 0,#fffbe9 62%,rgba(255,251,233,0) 100%);opacity:0;transition:opacity 1.2s}
+#kan.deru::before{opacity:1}
+#kb{opacity:0}
+#kan.niko #kb{opacity:1}
+#waku{--w:min(50vw,27vh);position:absolute;left:calc(50vw - var(--w)/2);width:var(--w);height:calc(var(--w)*2.068);top:calc(50vh - var(--w)*.98);border:3px dashed rgba(255,255,255,.9);border-radius:18px;display:none;box-shadow:0 0 0 2px rgba(0,0,0,.25)}
+#osirase{position:absolute;left:0;right:0;top:calc(env(safe-area-inset-top) + 18px);text-align:center;font-size:20px;font-weight:700;line-height:1.5;text-shadow:0 1px 6px #000,0 0 2px #000;padding:0 16px;display:none}
+#hito{position:absolute;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom) + 20px);background:#fffdf5;color:#33291c;border-radius:20px;padding:18px 18px 16px;text-align:center;transform:translateY(140%);transition:transform .6s cubic-bezier(.2,.9,.3,1.1);box-shadow:0 6px 24px rgba(0,0,0,.35)}
+#hito.deru{transform:none}
+#hito p{font-size:21px;font-weight:700;line-height:1.55}
+#hito .tugi{font-size:17px;display:none;margin-top:4px}
+#hito.owari .tugi{display:block}
+#hito a{display:none;margin:12px auto 0;background:#b5472f;color:#fff;text-decoration:none;font-weight:700;font-size:18px;border-radius:999px;padding:13px 22px;max-width:320px}
+#hito.owari a{display:block}
+#hajime{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:28px;text-align:center;background:linear-gradient(#141b48,#3b467c);z-index:5}
+#hajime h1{font-size:28px;line-height:1.5}
+#hajime p{font-size:17px;line-height:1.75}
+#hajime small{font-size:14px;line-height:1.7;opacity:.85}
+button{font:inherit;font-weight:700;font-size:21px;color:#33291c;background:#f9c246;border:0;border-radius:999px;padding:17px 34px}
+button:disabled{opacity:.6}
+</style>
+</head>
+<body>
+<div id="ba">
+  <div id="kan"><img id="ka" src="kannon_a.webp" alt=""><img id="kb" src="kannon_b.webp" alt=""></div>
+  <div id="waku"></div>
+  <div id="osirase" role="status"></div>
+  <div id="hito">
+    <p id="serifu">ようこそ、長善寺へ</p>
+    <p class="tugi" id="tugi"></p>
+    <a href="https://www.instagram.com/odozumai/">インスタで 見る</a>
+  </div>
+</div>
+<div id="hajime">
+  <h1>スマホで<br>のぞいてみよう</h1>
+  <p id="setu">ボタンを押して、紙の左の<br>観音さまに向けてください</p>
+  <button id="b">カメラを ひらく</button>
+  <small>カメラにうつったものは、このスマホの中だけで使います。<br>どこにも送りません。</small>
+  <a href="https://www.instagram.com/odozumai/" style="color:#f9c246;font-weight:700;font-size:17px;padding:10px">カメラを使わずに、インスタを見る</a>
+</div>
+<script type="module">
+const $=i=>document.getElementById(i), W=1030, H=2130;
+$('tugi').innerHTML=Date.now()<Date.parse('2026-12-31T20:00:00+09:00')?'12月31日 よる8時<br>「お堂住まい」が はじまります':'お寺の仏像たちの、<br>アニメと漫画をつくっています';
+let C=null, video=null, ctl=null, P=null, dim=null, deta=false, kie=0, tm=[], yuru=null;
+const sirase=t=>{ $('osirase').innerHTML=t; $('osirase').style.display=t?'block':'none' };
+function dame(t){ $('hajime').style.display='flex'; $('setu').textContent=t; $('b').textContent='もういちど'; $('b').disabled=false; $('b').onclick=()=>location.reload() }
+function kudaku(){ // カメラの絵を、画面いっぱいに（はみ出しは切る）
+  if(!video) return; const w=innerWidth,h=innerHeight,s=Math.max(w/video.videoWidth,h/video.videoHeight);
+  yuru={s,x:(w-video.videoWidth*s)/2,y:(h-video.videoHeight*s)/2};
+  Object.assign(video.style,{width:video.videoWidth*s+'px',height:video.videoHeight*s+'px',left:yuru.x+'px',top:yuru.y+'px'});
+}
+function kasaneru(m){ // 目印の絵の上の点 → 画面の点
+  const M=new Array(16).fill(0); for(let c=0;c<4;c++)for(let r=0;r<4;r++)for(let k=0;k<4;k++)M[c*4+r]+=P[k*4+r]*m[c*4+k];
+  const kx=dim[0]/W, ky=dim[1]/H, vw=video.videoWidth*yuru.s/2, vh=video.videoHeight*yuru.s/2;
+  // (x,y)=絵の左上からの位置 → 道具の座標は左下から
+  const col=(j,k)=>[M[j*4]*k,M[j*4+1]*k,M[j*4+3]*k], a=col(0,kx), b=col(1,-ky), t=[0,1,3].map(r=>M[12+r]+M[4+r]*dim[1]);
+  const g=v=>[ v[0]*vw+v[2]*(vw+yuru.x), -v[1]*vh+v[2]*(vh+yuru.y), v[2] ], A=g(a),B=g(b),T=g(t),q=T[2];
+  hanareru((x,y)=>{ const w=A[2]*x+B[2]*y+q; return [(A[0]*x+B[0]*y+T[0])/w,(A[1]*x+B[1]*y+T[1])/w] });
+  $('kan').style.transform=`matrix3d(${[A[0]/q,A[1]/q,0,A[2]/q, B[0]/q,B[1]/q,0,B[2]/q, 0,0,1,0, T[0]/q,T[1]/q,0,1].map(n=>n.toFixed(9)).join(',')})`;
+}
+let hami=0;
+function hanareru(f){ // 頭のてっぺんと右の手が、画面に入っているか
+  const [,ue]=f(595,-148), [migi]=f(1127,985), kire=ue<-8||migi>innerWidth+30;
+  hami=Math.max(-12,Math.min(12,hami+(kire?1:-1)));
+  if(hami===12) sirase('すこし はなれると、ぜんぶ 見えます'); else if(hami===-12&&$('osirase').textContent) sirase('');
+}
+function mieta(){
+  $('waku').style.display='none'; sirase(''); $('kan').style.visibility='visible';
+  if(deta) return; deta=true;
+  const ato=(f,s)=>tm.push(setTimeout(f,s));
+  requestAnimationFrame(()=>requestAnimationFrame(()=>$('kan').classList.add('deru')));
+  ato(()=>$('kan').classList.add('niko'),2600); ato(()=>$('hito').classList.add('deru'),2900); ato(()=>$('hito').classList.add('owari'),5600);
+}
+function kieta(){ $('kan').style.visibility='hidden'; if(!$('hito').classList.contains('owari')) sirase('観音さまに もういちど 向けてください') }
+$('b').onclick=async()=>{
+  $('b').disabled=true; $('b').textContent='じゅんび中…';
+  if(!navigator.mediaDevices?.getUserMedia) return dame('この画面では、カメラが使えません。SafariかChromeで開いてください');
+  let st; try{ st=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:'environment'},width:{ideal:960},height:{ideal:720}}}) }
+  catch(e){ return dame('カメラを「許可」にすると、のぞけます。押しまちがえたら、もういちどどうぞ') }
+  try{
+    video=document.createElement('video'); video.muted=true; video.playsInline=true; video.autoplay=true; video.setAttribute('playsinline',''); video.setAttribute('muted','');
+    $('ba').prepend(video); video.srcObject=st; if(video.readyState<1) await new Promise(r=>video.onloadedmetadata=r); await video.play();
+    video.width=video.videoWidth; video.height=video.videoHeight; kudaku(); addEventListener('resize',()=>setTimeout(kudaku,200));
+    const {Controller}=await import('./mindar-image.prod.js');
+    ctl=new Controller({inputWidth:video.videoWidth,inputHeight:video.videoHeight,maxTrack:1,warmupTolerance:3,missTolerance:8,filterMinCF:.0005,filterBeta:.01,
+      onUpdate:d=>{ if(d.type!=='updateMatrix') return; const m=d.worldMatrix; window.__n=(window.__n||0)+1;
+        if(m){ kasaneru(m); if(!C){C=true; mieta()} } else if(C){ C=false; kieta() } }});
+    P=ctl.getProjectionMatrix(); const r=await ctl.addImageTargets('mejirushi.mind'); dim=r.dimensions[0];
+    await ctl.dummyRun(video); ctl.processVideo(video);
+    $('hajime').style.display='none'; $('waku').style.display='block'; sirase('わくの中に、紙の左の<br>観音さまを いれてください'); window.__junbi=true;
+    setTimeout(()=>{ if(!deta) sirase('明るいところで、観音さまの全体が<br>うつるように 向けてください') },12000);
+  }catch(e){ console.error(e); window.__err=String(e); dame('このスマホでは、うまく動きませんでした') }
+};
+</script>
+</body>
+</html>
